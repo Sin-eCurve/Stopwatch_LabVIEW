@@ -14,6 +14,7 @@
 		<Property Name="specify.custom.address" Type="Bool">false</Property>
 		<Item Name="bcdto7seg.vi" Type="VI" URL="../bcdto7seg.vi"/>
 		<Item Name="counterff_6.vi" Type="VI" URL="../counterff_6.vi"/>
+		<Item Name="counterff.vi" Type="VI" URL="../counterff.vi"/>
 		<Item Name="Stopwatch.vi" Type="VI" URL="../Stopwatch.vi"/>
 		<Item Name="Dependencies" Type="Dependencies"/>
 		<Item Name="Build Specifications" Type="Build"/>
